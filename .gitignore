@@ -33,3 +33,9 @@ target/
 *.o
 *.obj
 .DS_Store
+
+# 蔷薇领线模块的本地 SQLite 运行数据（WAL 模式附带 -wal/-shm）
+*.db
+*.db-wal
+*.db-shm
+rose/rose_thread.db*
